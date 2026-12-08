@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PSP Mail Intake</title>
+<style>
+  :root { --bg:#fbfbf9; --fg:#1d1d1b; --muted:#5f6160; --line:#e3e3df; --accent:#1f5f4e }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --fg:#e9eaea; --muted:#9ea2a3; --line:#2a2e33; --accent:#6fc0a6;
+            color-scheme: dark }
+  }
+  * { box-sizing: border-box }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system,"Segoe UI",system-ui,sans-serif }
+  main { max-width:44rem; margin:0 auto; padding-block:4rem 5rem;
+         padding-left:max(20px,env(safe-area-inset-left,0px));
+         padding-right:max(20px,env(safe-area-inset-right,0px)) }
+  h1 { font-size:1.9rem; margin:0 0 .3rem; letter-spacing:-.01em; text-wrap:balance }
+  .sub { color:var(--muted); margin:0 0 2.5rem }
+  h2 { font-size:1rem; margin:2.5rem 0 .6rem; color:var(--accent);
+       text-transform:uppercase; letter-spacing:.06em }
+  ul { padding-left:1.1rem }
+  code { background:rgba(127,127,127,.15); padding:.1em .35em; border-radius:4px; font-size:.92em }
+  footer { margin-top:3.5rem; padding-top:1.5rem; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.9rem }
+  a { color:var(--accent) }
+</style>
+</head>
+<body>
+<main>
+  <h1>PSP Mail Intake</h1>
+  <p class="sub">A single-user tool for sorting email attachments.</p>
+
+  <h2>What it does</h2>
+  <p>The tool signs in to one Gmail mailbox — the mailbox of the person who installed it —
+     downloads the file attachments that arrive there, files them on that person's own
+     computer, and replies to the sender when a file cannot be used.</p>
+
+  <h2>Who uses it</h2>
+  <p>One account. It is not a service offered to anyone else, there is no sign-up, and no
+     other person can connect a mailbox to it.</p>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not delete or change any email.</li>
+    <li>It does not read any mailbox other than the one that authorised it.</li>
+    <li>It does not send any data to a third party.</li>
+  </ul>
+
+  <h2>Google API scopes used</h2>
+  <ul>
+    <li><code>gmail.readonly</code> — read messages and download their attachments.</li>
+    <li><code>gmail.send</code> — reply to the sender, inside the same email thread.</li>
+  </ul>
+
+  <footer><a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
